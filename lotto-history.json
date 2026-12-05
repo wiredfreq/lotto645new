@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-11-28T21:10:31.982Z",
+  "updatedAt": "2026-12-05T21:23:54.045Z",
   "source": "https://smok95.github.io/lotto/results/all.json",
   "count": 1000,
-  "latestDrawNo": 1252,
+  "latestDrawNo": 1253,
   "draws": [
+    {
+      "drawNo": 1253,
+      "date": "2026-12-05T00:00:00Z",
+      "numbers": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonus": 18,
+      "firstPrizeWinners": 16,
+      "firstPrizeAmount": 1681434985
+    },
     {
       "drawNo": 1252,
       "date": "2026-11-28T00:00:00Z",
@@ -14988,21 +15003,6 @@
       "bonus": 27,
       "firstPrizeWinners": 1,
       "firstPrizeAmount": 9741015900
-    },
-    {
-      "drawNo": 253,
-      "date": "2007-10-06T00:00:00Z",
-      "numbers": [
-        8,
-        19,
-        25,
-        31,
-        34,
-        36
-      ],
-      "bonus": 33,
-      "firstPrizeWinners": 4,
-      "firstPrizeAmount": 2466189525
     }
   ]
 }
